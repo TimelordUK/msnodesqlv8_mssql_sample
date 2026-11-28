@@ -1,6 +1,6 @@
 {
   "name": "msnodesqlv8_mssql_sample",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "examples of the mssql API using the msnodesqlv8 driver",
   "main": "index.js",
   "scripts": {
